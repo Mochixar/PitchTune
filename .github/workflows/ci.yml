@@ -1,0 +1,28 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  integration:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.11'
+      - name: Build and start services
+        run: docker compose up -d --build
+      - name: Wait for backend
+        run: |
+          for i in {1..30}; do
+            if curl -sSf http://localhost:8000/profiles; then
+              echo "backend up"; break
+            fi
+            sleep 1
+          done
+      - name: Install backend deps
+        run: python -m pip install -r backend/requirements.txt
+      - name: Run integration tests
+        run: python backend/test_integration.py
+      - name: Tear down
+        if: always()
+        run: docker compose down --volumes --remove-orphans

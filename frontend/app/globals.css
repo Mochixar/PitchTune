@@ -1,0 +1,29 @@
+:root{
+  --bg:#050308;
+  --panel:#0b0b12;
+  --cyan:#00f2ff;
+  --magenta:#ff00d4;
+  --muted:#9aa0a6;
+}
+html,body,#__next{height:100%;}
+body{margin:0;background:linear-gradient(180deg,var(--bg),#0a0310);color:var(--muted);font-family:Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial}
+.page-root{display:flex;flex-direction:column;align-items:center;gap:24px;padding:24px;height:100vh;overflow:hidden}
+.hud{position:fixed;left:24px;top:18px;color:var(--cyan);text-shadow:0 0 18px rgba(0,242,255,0.12);z-index:10}
+.control-panel{position:fixed;right:24px;top:18px;background:var(--panel);border:1px solid rgba(0,242,255,0.3);border-radius:8px;padding:18px;max-width:280px;z-index:10;max-height:70vh;overflow-y:auto}
+.section{margin-bottom:18px;border-bottom:1px solid rgba(255,0,212,0.2);padding-bottom:12px}
+.section:last-child{border:none}
+.section h3{margin:0 0 12px 0;font-size:13px;color:var(--magenta);text-transform:uppercase;letter-spacing:1px}
+.section p{margin:6px 0;font-size:12px}
+.form{display:flex;flex-direction:column;gap:8px}
+input{background:rgba(0,242,255,0.05);border:1px solid rgba(0,242,255,0.2);color:var(--cyan);padding:8px;border-radius:4px;font-size:12px}
+input::placeholder{color:rgba(0,242,255,0.4)}
+input:focus{outline:none;border-color:var(--cyan);box-shadow:0 0 8px rgba(0,242,255,0.3)}
+button{background:linear-gradient(135deg,var(--magenta),#ff0080);border:none;color:#fff;padding:8px 12px;border-radius:4px;cursor:pointer;font-size:12px;text-transform:uppercase;font-weight:600;transition:all 200ms}
+button:hover:not(:disabled){box-shadow:0 0 12px rgba(255,0,212,0.5)}
+button:disabled{opacity:0.5;cursor:not-allowed}
+.result{background:rgba(0,242,255,0.1);border-left:3px solid var(--cyan);padding:12px;border-radius:4px;font-size:12px;margin-top:12px}
+.result-error{border-left-color:#ff4444;background:rgba(255,68,68,0.1)}
+.result-identify{border-left-color:var(--magenta);background:rgba(255,0,212,0.1)}
+.result p{margin:4px 0}
+.canvas-wrap{width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+h1{font-size:20px;margin:0}

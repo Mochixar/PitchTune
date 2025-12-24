@@ -1,0 +1,18 @@
+Debugger listening on ws://127.0.0.1:61251/be82e9f7-8515-4def-9028-88ae5e6a71cb
+For help, see: https://nodejs.org/en/docs/inspector
+Debugger attached.
+
+> vocal-visualizer-frontend@0.1.0 dev
+> next dev -p 3000
+
+Debugger listening on ws://127.0.0.1:61255/65f25652-c829-4662-a296-46b5831c9a66
+For help, see: https://nodejs.org/en/docs/inspector
+Debugger attached.
+Debugger listening on ws://127.0.0.1:61258/5ee43f6c-2b48-47d1-96e1-359e0837cf78
+For help, see: https://nodejs.org/en/docs/inspector
+Debugger attached.
+  Γû▓ Next.js 15.0.0
+  - Local:        http://localhost:3000
+
+ Γ£ô Starting...
+ Γ£ô Ready in 8.5s
