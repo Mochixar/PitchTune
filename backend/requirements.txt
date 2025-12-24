@@ -1,9 +1,0 @@
-librosa
-numpy
-scikit-learn
-fastapi
-uvicorn
-soundfile
-scipy
-python-multipart
-requests
